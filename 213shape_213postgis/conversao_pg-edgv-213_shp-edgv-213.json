@@ -1,0 +1,7618 @@
+{
+  "metadados":{
+    "versao_arquivo": "0.0",
+    "modelo_A": "EDGV 2.1.3 DSGTools",
+    "versao_modelo_A": "2.01",
+    "modelo_B": "EDGV 2.1.3 SHP",
+    "versao_modelo_B": "1.00"
+  },
+  "__comment": "UTF-8",
+  "schema_A": "cb",
+  "schema_B": "",
+  "afixo_geom_A": {
+    "tipo": "sufixo",
+    "POINT": "_p",
+    "LINESTRING": "_l",
+    "POLYGON": "_a"
+  },
+  "afixo_geom_B": {
+    "tipo": "sufixo",
+    "POINT": "_P",
+    "LINESTRING": "_L",
+    "POLYGON": "_A"
+  },
+  "agregar_geom_A": false,
+  "agregar_geom_B": true,
+  "mapeamento_classes": [
+    {
+      "classe_A": "tra_condutor_hidrico",
+      "classe_B": "TRA_Condutor_Hidrico",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "tipotrechoduto",
+          "attr_B": "TIPOTRECHO",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Duto"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Calha"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Correia transportadora"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "edu_edif_ensino",
+      "classe_B": "EDU_Edif_Ensino"
+    },
+    {
+      "classe_A": "hid_barragem",
+      "classe_B": "HID_Barragem"
+    },
+    {
+      "classe_A": "hid_queda_dagua",
+      "classe_B": "HID_Queda_Dagua"
+    },
+    {
+      "classe_A": "tra_trecho_duto",
+      "classe_B": "TRA_Trecho_Duto",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "tipotrechoduto",
+          "attr_B": "TIPOTRECHO",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Duto"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Calha"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Correia transportadora"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_identific_trecho_rod",
+      "classe_B": "TRA_Identificador_Trecho_Rodoviario"
+    },
+    {
+      "classe_A": "hid_corredeira",
+      "classe_B": "HID_Corredeira"
+    },
+    {
+      "classe_A": "tra_posto_combustivel",
+      "classe_B": "TRA_Posto_Combustivel"
+    },
+    {
+      "classe_A": "pto_area_est_med_fenom",
+      "classe_B": "PTO_Area_Est_Med_Fenomenos"
+    },
+    {
+      "classe_A": "tra_edif_constr_portuaria",
+      "classe_B": "TRA_Edif_Constr_Portuaria"
+    },
+    {
+      "classe_A": "lim_delimitacao_fisica",
+      "classe_B": "LIM_Delimitacao_Fisica"
+    },
+    {
+      "classe_A": "lim_limite_politico_adm",
+      "classe_B": "LIM_Limite_Politico_Administrativo",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "coincidecomdentrode",
+          "attr_B": "COINCIDECO",
+          "traducao": [
+            {
+              "valor_A": 2,
+              "valor_B": "Contorno Massa D'Água"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Cumeada"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Linha Seca"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Costa Visível da Carta"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Rodovia"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Ferrovia"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Trecho de drenagem"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Massa D'Água"
+            },
+            {
+              "valor_A": 99,
+              "valor_B": "Não Identificado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "lim_limite_intra_munic_adm",
+      "classe_B": "LIM_Limite_Intra_Municipal_Administrativo",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "coincidecomdentrode",
+          "attr_B": "COINCIDECO",
+          "traducao": [
+            {
+              "valor_A": 2,
+              "valor_B": "Contorno Massa D'Água"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Cumeada"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Linha Seca"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Costa Visível da Carta"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Rodovia"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Ferrovia"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Trecho de drenagem"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Massa D'Água"
+            },
+            {
+              "valor_A": 99,
+              "valor_B": "Não Identificado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "edu_edif_const_lazer",
+      "classe_B": "EDU_Edif_Const_Lazer"
+    },
+    {
+      "classe_A": "lim_unidade_federacao",
+      "classe_B": "LIM_Unidade_Federacao"
+    },
+    {
+      "classe_A": "adm_area_pub_civil",
+      "classe_B": "ADM_Area_Pub_Civil"
+    },
+    {
+      "classe_A": "tra_ponto_duto",
+      "classe_B": "TRA_Ponto_Duto",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "relacionado",
+          "attr_B": "RELACIONAD",
+          "traducao": [
+            {
+              "valor_A": 1,
+              "valor_B": "Ponto inicial"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Ponto final"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Local crítico"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Depósito geral"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Ponto de ramificação"
+            },
+            {
+              "valor_A": 17,
+              "valor_B": "Interrupção com a Moldura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_ponto_rodoviario_ferrov",
+      "classe_B": "TRA_Ponto_Rodoviario_Ferrov",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "relacionado",
+          "attr_B": "RELACIONAD",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Túnel"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Passagem elevada ou viaduto"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Ponte"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Travessia"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Edificação rodoviária"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Galeria ou bueiro"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Mudança de atributo"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Entroncamento"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Início ou fim de trecho"
+            },
+            {
+              "valor_A": 10,
+              "valor_B": "Edificação Metro Ferroviária"
+            },
+            {
+              "valor_A": 11,
+              "valor_B": "Localidade"
+            },
+            {
+              "valor_A": 12,
+              "valor_B": "Pátio"
+            },
+            {
+              "valor_A": 13,
+              "valor_B": "Passagem de nível"
+            },
+            {
+              "valor_A": 17,
+              "valor_B": "Interrupção com a Moldura"
+            },
+            {
+              "valor_A": 19,
+              "valor_B": "Barragem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_cremalheira",
+      "classe_B": "TRA_Cremalheira"
+    },
+    {
+      "classe_A": "loc_cidade",
+      "classe_B": "LOC_Cidade"
+    },
+    {
+      "classe_A": "edu_edif_religiosa",
+      "classe_B": "EDU_Edif_Religiosa"
+    },
+    {
+      "classe_A": "tra_faixa_seguranca",
+      "classe_B": "TRA_Faixa_Seguranca"
+    },
+    {
+      "classe_A": "lim_area_uso_comunitario",
+      "classe_B": "LIM_Area_Uso_Comunitario"
+    },
+    {
+      "classe_A": "hid_trecho_massa_dagua",
+      "classe_B": "HID_Trecho_Massa_Dagua",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "tipotrechomassa",
+          "attr_B": "TIPOTRECHO",
+          "traducao": [
+            {
+              "valor_A": 1,
+              "valor_B": "Rio"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Canal"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Laguna"
+            },
+            {
+              "valor_A": 10,
+              "valor_B": "Represa/açude"
+            },
+            {
+              "valor_A": 99,
+              "valor_B": "Outros"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "veg_campinarana",
+      "classe_B": "VEG_Campinarana",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "classificacaoporte",
+          "attr_B": "CLASSIFICA",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Arbórea"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Arbustiva"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Herbácea"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Rasteira"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Misto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "enc_torre_comunic",
+      "classe_B": "ENC_Torre_Comunic",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "posicaoreledific",
+          "attr_B": "POSICAOREL",
+          "traducao": [
+            {
+              "valor_A": 14,
+              "valor_B": "Isolado"
+            },
+            {
+              "valor_A": 17,
+              "valor_B": "Adjacente a edificação"
+            },
+            {
+              "valor_A": 18,
+              "valor_B": "Sobre edificação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_ponte",
+      "classe_B": "TRA_Ponte"
+    },
+    {
+      "classe_A": "lim_regiao_administrativa",
+      "classe_B": "LIM_Regiao_Administrativa"
+    },
+    {
+      "classe_A": "lim_unidade_conserv_nao_snuc",
+      "classe_B": "LIM_Unidade_Conservacao_Nao_SNUC"
+    },
+    {
+      "classe_A": "tra_travessia",
+      "classe_B": "TRA_Travessia",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "tipotravessia",
+          "attr_B": "TIPOTRAVES",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecida"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Vau natural"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Vau construída"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Bote transportador"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Balsa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_local_critico",
+      "classe_B": "TRA_Local_Critico"
+    },
+    {
+      "classe_A": "adm_edif_pub_militar",
+      "classe_B": "ADM_Edif_Pub_Militar"
+    },
+    {
+      "classe_A": "eco_equip_agropec",
+      "classe_B": "ECO_Equip_Agropec"
+    },
+    {
+      "classe_A": "hid_natureza_fundo",
+      "classe_B": "HID_Natureza_Fundo"
+    },
+    {
+      "classe_A": "lim_sub_distrito",
+      "classe_B": "LIM_Sub_Distrito"
+    },
+    {
+      "classe_A": "rel_alter_fisiog_antropica",
+      "classe_B": "REL_Alteracao_Fisiografica_Antropica"
+    },
+    {
+      "classe_A": "sau_edif_servico_social",
+      "classe_B": "SAU_Edif_Servico_Social"
+    },
+    {
+      "classe_A": "tra_ciclovia",
+      "classe_B": "TRA_Ciclovia"
+    },
+    {
+      "classe_A": "hid_confluencia",
+      "classe_B": "HID_Confluencia",
+      "atributos_default_B": [
+        {
+          "nome_atributo": "RELACIONAD",
+          "valor": "Confluência"
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_sinalizacao",
+      "classe_B": "TRA_Sinalizacao"
+    },
+    {
+      "classe_A": "tra_patio",
+      "classe_B": "TRA_Patio"
+    },
+    {
+      "classe_A": "tra_galeria_bueiro",
+      "classe_B": "TRA_Galeria_Bueiro"
+    },
+    {
+      "classe_A": "lim_limite_area_especial",
+      "classe_B": "LIM_Limite_Area_Especial",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "coincidecomdentrode",
+          "attr_B": "COINCIDECO",
+          "traducao": [
+            {
+              "valor_A": 2,
+              "valor_B": "Contorno Massa D'Água"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Cumeada"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Linha Seca"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Costa Visível da Carta"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Rodovia"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Ferrovia"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Trecho de drenagem"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Massa D'Água"
+            },
+            {
+              "valor_A": 99,
+              "valor_B": "Não Identificado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_edif_metro_ferroviaria",
+      "classe_B": "TRA_Edif_Metro_Ferroviaria"
+    },
+    {
+      "classe_A": "hid_recife",
+      "classe_B": "HID_Recife"
+    },
+    {
+      "classe_A": "veg_veg_restinga",
+      "classe_B": "VEG_Veg_Restinga",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "classificacaoporte",
+          "attr_B": "CLASSIFICA",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Arbórea"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Arbustiva"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Herbácea"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Rasteira"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Misto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "lim_limite_particular",
+      "classe_B": "LIM_Limite_Particular",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "coincidecomdentrode",
+          "attr_B": "COINCIDECO",
+          "traducao": [
+            {
+              "valor_A": 2,
+              "valor_B": "Contorno Massa D'Água"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Cumeada"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Linha Seca"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Costa Visível da Carta"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Rodovia"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Ferrovia"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Trecho de drenagem"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Massa D'Água"
+            },
+            {
+              "valor_A": 99,
+              "valor_B": "Não Identificado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_girador_ferroviario",
+      "classe_B": "TRA_Girador_Ferroviario"
+    },
+    {
+      "classe_A": "lim_outras_unid_protegidas",
+      "classe_B": "LIM_Outras_Unid_Protegidas"
+    },
+    {
+      "classe_A": "tra_area_duto",
+      "classe_B": "TRA_Area_Duto"
+    },
+    {
+      "classe_A": "adm_posto_pol_rod",
+      "classe_B": "ADM_Posto_Pol_Rod"
+    },
+    {
+      "classe_A": "rel_rocha",
+      "classe_B": "REL_Rocha"
+    },
+    {
+      "classe_A": "rel_elemento_fisiog_natural",
+      "classe_B": "REL_Elemento_Fisiografico_Natural"
+    },
+    {
+      "classe_A": "hid_banco_areia",
+      "classe_B": "HID_Banco_Areia"
+    },
+    {
+      "classe_A": "hid_terreno_suj_inundacao",
+      "classe_B": "HID_Terreno_Sujeito_Inundacao"
+    },
+    {
+      "classe_A": "tra_caminho_aereo",
+      "classe_B": "TRA_Caminho_Aereo"
+    },
+    {
+      "classe_A": "hid_trecho_drenagem",
+      "classe_B": "HID_Trecho_Drenagem",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "coincidecomdentrode",
+          "attr_B": "COINCIDECO",
+          "traducao": [
+            {
+              "valor_A": 1,
+              "valor_B": "Rio"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Canal"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Laguna"
+            },
+            {
+              "valor_A": 10,
+              "valor_B": "Represa/açude"
+            },
+            {
+              "valor_A": 11,
+              "valor_B": "Vala"
+            },
+            {
+              "valor_A": 12,
+              "valor_B": "Queda d'água"
+            },
+            {
+              "valor_A": 13,
+              "valor_B": "Corredeira"
+            },
+            {
+              "valor_A": 14,
+              "valor_B": "Eclusa"
+            },
+            {
+              "valor_A": 15,
+              "valor_B": "Terreno sujeito a inundação"
+            },
+            {
+              "valor_A": 16,
+              "valor_B": "Foz marítima"
+            },
+            {
+              "valor_A": 19,
+              "valor_B": "Barragem"
+            },
+            {
+              "valor_A": 97,
+              "valor_B": "Não aplicável"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "lim_distrito",
+      "classe_B": "LIM_Distrito"
+    },
+    {
+      "classe_A": "adm_posto_fiscal",
+      "classe_B": "ADM_Posto_Fiscal"
+    },
+    {
+      "classe_A": "edu_ruina",
+      "classe_B": "EDU_Ruina"
+    },
+    {
+      "classe_A": "lim_terra_publica",
+      "classe_B": "LIM_Terra_Publica"
+    },
+    {
+      "classe_A": "loc_capital",
+      "classe_B": "LOC_Capital"
+    },
+    {
+      "classe_A": "loc_edificacao",
+      "classe_B": "LOC_Edificacao"
+    },
+    {
+      "classe_A": "tra_fundeadouro",
+      "classe_B": "TRA_Fundeadouro"
+    },
+    {
+      "classe_A": "asb_cemiterio",
+      "classe_B": "ASB_Cemiterio"
+    },
+    {
+      "classe_A": "veg_caatinga",
+      "classe_B": "VEG_Caatinga",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "classificacaoporte",
+          "attr_B": "CLASSIFICA",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Arbórea"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Arbustiva"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Herbácea"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Rasteira"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Misto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "enc_ponto_trecho_energia",
+      "classe_B": "ENC_Ponto_Trecho_Energia"
+    },
+    {
+      "classe_A": "tra_edif_rodoviaria",
+      "classe_B": "TRA_Edif_Rodoviaria"
+    },
+    {
+      "classe_A": "tra_passagem_nivel",
+      "classe_B": "TRA_Passagem_Nivel"
+    },
+    {
+      "classe_A": "tra_obstaculo_navegacao",
+      "classe_B": "TRA_Obstaculo_Navegacao"
+    },
+    {
+      "classe_A": "rel_ponto_cotado_altimetrico",
+      "classe_B": "REL_Ponto_Cotado_Altimetrico"
+    },
+    {
+      "classe_A": "eco_plataforma",
+      "classe_B": "ECO_Plataforma"
+    },
+    {
+      "classe_A": "lim_terra_indigena",
+      "classe_B": "LIM_Terra_Indigena",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "areaoficialha",
+          "attr_B": "AREAOFICIA"
+        }
+      ]
+    },
+    {
+      "classe_A": "asb_dep_saneamento",
+      "classe_B": "ASB_Dep_Saneamento",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "finalidade",
+          "attr_B": "FINALIDADE",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Armazenamento"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Tratamento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "enc_grupo_transformadores",
+      "classe_B": "ENC_Grupo_Transformadores"
+    },
+    {
+      "classe_A": "enc_est_gerad_energia_eletr",
+      "classe_B": "ENC_Est_Gerad_Energia_Eletrica"
+    },
+    {
+      "classe_A": "lim_area_de_propriedade_particular",
+      "classe_B": "LIM_Area_De_Propriedade_Particular"
+    },
+    {
+      "classe_A": "hid_comporta",
+      "classe_B": "HID_Comporta"
+    },
+    {
+      "classe_A": "asb_dep_abast_agua",
+      "classe_B": "ASB_Dep_Abast_Agua",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "finalidade",
+          "attr_B": "FINALIDADE",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Tratamento"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Recalque"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Distribuição"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Armazenamento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "loc_area_habitacional",
+      "classe_B": "LOC_Area_Habitacional"
+    },
+    {
+      "classe_A": "rel_ponto_cotado_batimetrico",
+      "classe_B": "REL_Ponto_Cotado_Batimetrico",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "profundidade",
+          "attr_B": "PROFUNDIDA"
+        }
+      ]
+    },
+    {
+      "classe_A": "hid_foz_maritima",
+      "classe_B": "HID_Foz_Maritima"
+    },
+    {
+      "classe_A": "eco_deposito_geral",
+      "classe_B": "ECO_Deposito_Geral"
+    },
+    {
+      "classe_A": "sau_area_servico_social",
+      "classe_B": "SAU_Area_Servico_Social"
+    },
+    {
+      "classe_A": "tra_passag_elevada_viaduto",
+      "classe_B": "TRA_Passag_Elevada_Viaduto"
+    },
+    {
+      "classe_A": "adm_edif_pub_civil",
+      "classe_B": "ADM_Edif_Pub_Civil"
+    },
+    {
+      "classe_A": "veg_estepe",
+      "classe_B": "VEG_Estepe"
+    },
+    {
+      "classe_A": "lim_bairro",
+      "classe_B": "LIM_Bairro"
+    },
+    {
+      "classe_A": "lim_unidade_uso_sustentavel",
+      "classe_B": "LIM_Unidade_Uso_Sustentavel"
+    },
+    {
+      "classe_A": "enc_termeletrica",
+      "classe_B": "ENC_Termeletrica"
+    },
+    {
+      "classe_A": "rel_curva_batimetrica",
+      "classe_B": "REL_Curva_Batimetrica",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "profundidade",
+          "attr_B": "PROFUNDIDA"
+        }
+      ]
+    },
+    {
+      "classe_A": "asb_edif_saneamento",
+      "classe_B": "ASB_Edif_Saneamento"
+    },
+    {
+      "classe_A": "enc_edif_energia",
+      "classe_B": "ENC_Edif_Energia"
+    },
+    {
+      "classe_A": "edu_area_ruinas",
+      "classe_B": "EDU_Area_Ruinas"
+    },
+    {
+      "classe_A": "rel_terreno_exposto",
+      "classe_B": "REL_Terreno_Exposto"
+    },
+    {
+      "classe_A": "edu_campo_quadra",
+      "classe_B": "EDU_Campo_Quadra"
+    },
+    {
+      "classe_A": "hid_area_umida",
+      "classe_B": "HID_Area_Umida"
+    },
+    {
+      "classe_A": "hid_bacia_hidrografica",
+      "classe_B": "HID_Bacia_Hidrografica"
+    },
+    {
+      "classe_A": "eco_edif_industrial",
+      "classe_B": "ECO_Edif_Industrial"
+    },
+    {
+      "classe_A": "eco_edif_agrop_ext_veg_pesca",
+      "classe_B": "ECO_Edif_Agropec_Ext_Vegetal_Pesca"
+    },
+    {
+      "classe_A": "hid_reservatorio_hidrico",
+      "classe_B": "HID_Reservatorio_Hidrico"
+    },
+    {
+      "classe_A": "loc_hab_indigena",
+      "classe_B": "LOC_Hab_Indigena"
+    },
+    {
+      "classe_A": "loc_nome_local",
+      "classe_B": "LOC_Nome_Local"
+    },
+    {
+      "classe_A": "veg_veg_area_contato",
+      "classe_B": "VEG_Veg_Area_Contato",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "classificacaoporte",
+          "attr_B": "CLASSIFICA",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Arbórea"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Arbustiva"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Herbácea"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Rasteira"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Misto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "hid_ilha",
+      "classe_B": "HID_Ilha"
+    },
+    {
+      "classe_A": "lim_unidade_protecao_integral",
+      "classe_B": "LIM_Unidade_Protecao_Integral"
+    },
+    {
+      "classe_A": "pto_pto_ref_geod_topo",
+      "classe_B": "PTO_Pto_Ref_Geod_Topo"
+    },
+    {
+      "classe_A": "hid_rocha_em_agua",
+      "classe_B": "HID_Rocha_Em_Agua"
+    },
+    {
+      "classe_A": "hid_quebramar_molhe",
+      "classe_B": "HID_Quebramar_Molhe"
+    },
+    {
+      "classe_A": "edu_arquibancada",
+      "classe_B": "EDU_Arquibancada"
+    },
+    {
+      "classe_A": "tra_trecho_rodoviario",
+      "classe_B": "TRA_Trecho_Rodoviario",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "tipotrechorod",
+          "attr_B": "TIPOTRECHO",
+          "traducao": [
+            {
+              "valor_A": 1,
+              "valor_B": "Acesso"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Rodovia"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Caminho carroçável"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Auto-estrada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "rel_dolina",
+      "classe_B": "REL_Dolina"
+    },
+    {
+      "classe_A": "enc_trecho_comunic",
+      "classe_B": "ENC_Trecho_Comunic",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "tipotrechocomunic",
+          "attr_B": "TIPOTRECHO",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Dados"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Telegráfica"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Telefônica"
+            },
+            {
+              "valor_A": 99,
+              "valor_B": "Outros"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "eco_area_ext_mineral",
+      "classe_B": "ECO_Area_Ext_Mineral"
+    },
+    {
+      "classe_A": "adm_area_pub_militar",
+      "classe_B": "ADM_Area_Pub_Militar"
+    },
+    {
+      "classe_A": "eco_area_industrial",
+      "classe_B": "ECO_Area_Industrial"
+    },
+    {
+      "classe_A": "lim_limite_operacional",
+      "classe_B": "LIM_Limite_Operacional",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "coincidecomdentrode",
+          "attr_B": "COINCIDECO",
+          "traducao": [
+            {
+              "valor_A": 2,
+              "valor_B": "Contorno Massa D'Água"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Cumeada"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Linha Seca"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Costa Visível da Carta"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Rodovia"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Ferrovia"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Trecho de drenagem"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Massa D'Água"
+            },
+            {
+              "valor_A": 99,
+              "valor_B": "Não Identificado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "eco_area_agrop_ext_veg_pesca",
+      "classe_B": "ECO_Area_Agropec_Ext_Vegetal_Pesca"
+    },
+    {
+      "classe_A": "loc_aglomerado_rural_isolado",
+      "classe_B": "LOC_Aglomerado_Rural_Isolado"
+    },
+    {
+      "classe_A": "loc_aglom_rural_de_ext_urbana",
+      "classe_B": "LOC_Aglomerado_Rural_De_Extensao_Urbana"
+    },
+    {
+      "classe_A": "tra_tunel",
+      "classe_B": "TRA_Tunel"
+    },
+    {
+      "classe_A": "edu_pista_competicao",
+      "classe_B": "EDU_Pista_Competicao"
+    },
+    {
+      "classe_A": "eco_edif_ext_mineral",
+      "classe_B": "ECO_Edif_Ext_Mineral"
+    },
+    {
+      "classe_A": "tra_pista_ponto_pouso",
+      "classe_B": "TRA_Pista_Ponto_Pouso"
+    },
+    {
+      "classe_A": "rel_duna",
+      "classe_B": "REL_Duna"
+    },
+    {
+      "classe_A": "enc_torre_energia",
+      "classe_B": "ENC_Torre_Energia"
+    },
+    {
+      "classe_A": "enc_area_comunicacao",
+      "classe_B": "ENC_Area_Comunicacao"
+    },
+    {
+      "classe_A": "hid_limite_massa_dagua",
+      "classe_B": "HID_Limite_Massa_Dagua",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "alturamediamargem",
+          "attr_B": "ALTURAMEDI"
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_edif_constr_aeroportuaria",
+      "classe_B": "TRA_Edif_Constr_Aeroportuaria"
+    },
+    {
+      "classe_A": "loc_edif_habitacional",
+      "classe_B": "LOC_Edif_Habitacional"
+    },
+    {
+      "classe_A": "sau_edif_saude",
+      "classe_B": "SAU_Edif_Saude"
+    },
+    {
+      "classe_A": "eco_edif_comerc_serv",
+      "classe_B": "ECO_Edif_Comerc_Serv",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "finalidade",
+          "attr_B": "FINALIDADE",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Comercial"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Serviço"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Mista"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "hid_ponto_inicio_drenagem",
+      "classe_B": "HID_Ponto_Inicio_Drenagem",
+      "atributos_default_B": [
+        {
+          "nome_atributo": "RELACIONAD",
+          "valor": "Ponto início drenagem"
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_ponto_hidroviario",
+      "classe_B": "TRA_Ponto_Hidroviario",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "relacionado",
+          "attr_B": "RELACIONAD",
+          "traducao": [
+            {
+              "valor_A": 12,
+              "valor_B": "Queda dágua"
+            },
+            {
+              "valor_A": 13,
+              "valor_B": "Corredeira"
+            },
+            {
+              "valor_A": 14,
+              "valor_B": "Eclusa"
+            },
+            {
+              "valor_A": 16,
+              "valor_B": "Foz marítima"
+            },
+            {
+              "valor_A": 17,
+              "valor_B": "Interrupção com a Moldura"
+            },
+            {
+              "valor_A": 19,
+              "valor_B": "Barragem"
+            },
+            {
+              "valor_A": 21,
+              "valor_B": "Confluência"
+            },
+            {
+              "valor_A": 22,
+              "valor_B": "Complexo portuário"
+            },
+            {
+              "valor_A": 22,
+              "valor_B": "Entre trechos hidroviários"
+            },
+            {
+              "valor_A": 24,
+              "valor_B": "Atracadouro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "enc_zona_linhas_energia_com",
+      "classe_B": "ENC_Zona_Linhas_Energia_Comunicacao"
+    },
+    {
+      "classe_A": "edu_edif_const_turistica",
+      "classe_B": "EDU_Edif_Const_Turistica"
+    },
+    {
+      "classe_A": "edu_piscina",
+      "classe_B": "EDU_Piscina"
+    },
+    {
+      "classe_A": "hid_ponto_drenagem",
+      "classe_B": "HID_Ponto_Drenagem",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "relacionado",
+          "attr_B": "RELACIONAD",
+          "traducao": [
+            {
+              "valor_A": 1,
+              "valor_B": "Eclusa"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Barragem"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Comporta"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Queda d'água"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Corredeira"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Foz marítima"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Sumidouro"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Lago"
+            },
+            {
+              "valor_A": 10,
+              "valor_B": "Lagoa"
+            },
+            {
+              "valor_A": 11,
+              "valor_B": "Laguna"
+            },
+            {
+              "valor_A": 12,
+              "valor_B": "Represa/ açude"
+            },
+            {
+              "valor_A": 13,
+              "valor_B": "Entre trechos de drenagem"
+            },
+            {
+              "valor_A": 16,
+              "valor_B": "Vertedouro"
+            },
+            {
+              "valor_A": 17,
+              "valor_B": "Interrupção à Jusante"
+            },
+            {
+              "valor_A": 18,
+              "valor_B": "Interrupção à Montante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_arruamento",
+      "classe_B": "TRA_Arruamento"
+    },
+    {
+      "classe_A": "asb_area_abast_agua",
+      "classe_B": "ASB_Area_Abast_Agua"
+    },
+    {
+      "classe_A": "enc_antena_comunic",
+      "classe_B": "ENC_Antena_Comunic",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "posicaoreledific",
+          "attr_B": "POSICAOREL",
+          "traducao": [
+            {
+              "valor_A": 14,
+              "valor_B": "Isolado"
+            },
+            {
+              "valor_A": 17,
+              "valor_B": "Adjacente a edificação"
+            },
+            {
+              "valor_A": 18,
+              "valor_B": "Sobre edificação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "tra_atracadouro",
+      "classe_B": "TRA_Atracadouro"
+    },
+    {
+      "classe_A": "veg_floresta",
+      "classe_B": "VEG_Floresta",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "classificacaoporte",
+          "attr_B": "CLASSIFICA",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Arbórea"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Arbustiva"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Herbácea"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Rasteira"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Misto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "rel_pico",
+      "classe_B": "REL_Pico"
+    },
+    {
+      "classe_A": "enc_edif_comunic",
+      "classe_B": "ENC_Edif_Comunic",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "tipoedifcomunic",
+          "attr_B": "TIPOEDIFCO",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Centro de operações"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Central comutação e transmissão"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Estação radio-base"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Estação repetidora"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "enc_trecho_energia",
+      "classe_B": "ENC_Trecho_Energia"
+    },
+    {
+      "classe_A": "edu_area_lazer",
+      "classe_B": "EDU_Area_Lazer"
+    },
+    {
+      "classe_A": "veg_brejo_pantano",
+      "classe_B": "VEG_Brejo_Pantano",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "classificacaoporte",
+          "attr_B": "CLASSIFICA",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Arbórea"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Arbustiva"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Herbácea"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Rasteira"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Misto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "lim_area_desenv_controle",
+      "classe_B": "LIM_Area_Desenvolvimento_Controle"
+    },
+    {
+      "classe_A": "sau_area_saude",
+      "classe_B": "SAU_Area_Saude"
+    },
+    {
+      "classe_A": "tra_travessia_pedestre",
+      "classe_B": "TRA_Travessia_Pedestre"
+    },
+    {
+      "classe_A": "tra_trecho_ferroviario",
+      "classe_B": "TRA_Trecho_Ferroviario",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "tipotrechoferrov",
+          "attr_B": "TIPOTRECHO",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Bonde"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Aeromóvel"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Ferrovia"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Metrovia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "edu_area_ensino",
+      "classe_B": "EDU_Area_Ensino"
+    },
+    {
+      "classe_A": "enc_area_energia_eletrica",
+      "classe_B": "ENC_Area_Energia_Eletrica"
+    },
+    {
+      "classe_A": "tra_eclusa",
+      "classe_B": "TRA_Eclusa"
+    },
+    {
+      "classe_A": "tra_area_estrut_transporte",
+      "classe_B": "TRA_Area_Estrut_Transportes"
+    },
+    {
+      "classe_A": "loc_area_urbana_isolada",
+      "classe_B": "LOC_Area_Urbana_Isolada"
+    },
+    {
+      "classe_A": "asb_edif_abast_agua",
+      "classe_B": "ASB_Edif_Abast_Agua"
+    },
+    {
+      "classe_A": "lim_area_de_litigio",
+      "classe_B": "LIM_Area_De_Litigio"
+    },
+    {
+      "classe_A": "pto_edif_constr_est_med_fen",
+      "classe_B": "PTO_Edif_Constr_Est_Med"
+    },
+    {
+      "classe_A": "edu_area_religiosa",
+      "classe_B": "EDU_Area_Religiosa"
+    },
+    {
+      "classe_A": "veg_cerrado_cerradao",
+      "classe_B": "VEG_Cerrado_Cerradao",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "classificacaoporte",
+          "attr_B": "CLASSIFICA",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Arbórea"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Arbustiva"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Herbácea"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Rasteira"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Misto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "enc_hidreletrica",
+      "classe_B": "ENC_Hidreletrica"
+    },
+    {
+      "classe_A": "hid_fonte_dagua",
+      "classe_B": "HID_Fonte_Dagua"
+    },
+    {
+      "classe_A": "tra_entroncamento",
+      "classe_B": "TRA_Entroncamento"
+    },
+    {
+      "classe_A": "tra_funicular",
+      "classe_B": "TRA_Funicular"
+    },
+    {
+      "classe_A": "tra_trilha_picada",
+      "classe_B": "TRA_Trilha_Picada"
+    },
+    {
+      "classe_A": "lim_municipio",
+      "classe_B": "LIM_Municipio"
+    },
+    {
+      "classe_A": "hid_massa_dagua",
+      "classe_B": "HID_Massa_Dagua"
+    },
+    {
+      "classe_A": "loc_area_edificada",
+      "classe_B": "LOC_Area_Edificada"
+    },
+    {
+      "classe_A": "tra_trecho_hidroviario",
+      "classe_B": "TRA_Trecho_Hidroviario"
+    },
+    {
+      "classe_A": "edu_coreto_tribuna",
+      "classe_B": "EDU_Coreto_Tribuna"
+    },
+    {
+      "classe_A": "asb_area_saneamento",
+      "classe_B": "ASB_Area_Saneamento"
+    },
+    {
+      "classe_A": "veg_campo",
+      "classe_B": "VEG_Campo"
+    },
+    {
+      "classe_A": "pto_pto_controle",
+      "classe_B": "PTO_Pto_Controle"
+    },
+    {
+      "classe_A": "pto_pto_est_med_fenomenos",
+      "classe_B": "PTO_Pto_Est_Med_Fenomenos"
+    },
+    {
+      "classe_A": "veg_macega_chavascal",
+      "classe_B": "VEG_Macega_Chavascal",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "classificacaoporte",
+          "attr_B": "CLASSIFICA",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Arbórea"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Arbustiva"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Herbácea"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Rasteira"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Misto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "lim_pais",
+      "classe_B": "LIM_Pais"
+    },
+    {
+      "classe_A": "veg_veg_cultivada",
+      "classe_B": "VEG_Veg_Cultivada",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "classificacaoporte",
+          "attr_B": "CLASSIFICA",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Arbórea"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Arbustiva"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Herbácea"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Rasteira"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Misto"
+            }
+          ]
+        },
+        {
+          "attr_A": "finalidade",
+          "attr_B": "FINALIDADE",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecida"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Exploração econômica"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Subistência"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Conservação ambiental"
+            },
+            {
+              "valor_A": 99,
+              "valor_B": "Outros"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "eco_area_comerc_serv",
+      "classe_B": "ECO_Area_Comerc_Serv"
+    },
+    {
+      "classe_A": "lim_marco_de_limite",
+      "classe_B": "LIM_Marco_De_Limite"
+    },
+    {
+      "classe_A": "eco_ext_mineral",
+      "classe_B": "ECO_Ext_Mineral"
+    },
+    {
+      "classe_A": "lim_linha_de_limite",
+      "classe_B": "LIM_Linha_De_Limite",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "coincidecomdentrode",
+          "attr_B": "COINCIDECO",
+          "traducao": [
+            {
+              "valor_A": 2,
+              "valor_B": "Contorno Massa D'Água"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Cumeada"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Linha Seca"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Costa Visível da Carta"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Rodovia"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Ferrovia"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Trecho de drenagem"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Massa D'Água"
+            },
+            {
+              "valor_A": 99,
+              "valor_B": "Não Identificado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "loc_vila",
+      "classe_B": "LOC_Vila"
+    },
+    {
+      "classe_A": "rel_gruta_caverna",
+      "classe_B": "REL_Gruta_Caverna"
+    },
+    {
+      "classe_A": "hid_sumidouro_vertedouro",
+      "classe_B": "HID_Sumidouro_Vertedouro"
+    },
+    {
+      "classe_A": "veg_mangue",
+      "classe_B": "VEG_Mangue",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "classificacaoporte",
+          "attr_B": "CLASSIFICA",
+          "traducao": [
+            {
+              "valor_A": 0,
+              "valor_B": "Desconhecido"
+            },
+            {
+              "valor_A": 1,
+              "valor_B": "Arbórea"
+            },
+            {
+              "valor_A": 2,
+              "valor_B": "Arbustiva"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Herbácea"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Rasteira"
+            },
+            {
+              "valor_A": 98,
+              "valor_B": "Misto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classe_A": "rel_curva_nivel",
+      "classe_B": "REL_Curva_Nivel"
+    },
+    {
+      "classe_A": "lim_outros_limites_oficiais",
+      "classe_B": "LIM_Outros_Limites_Oficiais",
+      "mapeamento_atributos": [
+        {
+          "attr_A": "coincidecomdentrode",
+          "attr_B": "COINCIDECO",
+          "traducao": [
+            {
+              "valor_A": 2,
+              "valor_B": "Contorno Massa D'Água"
+            },
+            {
+              "valor_A": 3,
+              "valor_B": "Cumeada"
+            },
+            {
+              "valor_A": 4,
+              "valor_B": "Linha Seca"
+            },
+            {
+              "valor_A": 5,
+              "valor_B": "Costa Visível da Carta"
+            },
+            {
+              "valor_A": 6,
+              "valor_B": "Rodovia"
+            },
+            {
+              "valor_A": 7,
+              "valor_B": "Ferrovia"
+            },
+            {
+              "valor_A": 8,
+              "valor_B": "Trecho de drenagem"
+            },
+            {
+              "valor_A": 9,
+              "valor_B": "Massa D'Água"
+            },
+            {
+              "valor_A": 99,
+              "valor_B": "Não Identificado"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mapeamento_atributos": [
+    {
+      "attr_A": "tipocondutor",
+      "attr_B": "TIPOCONDUT",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Calha"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Tubulação"
+        }
+      ]
+    },
+    {
+      "attr_A": "nrdutos",
+      "attr_B": "NRDUTOS"
+    },
+    {
+      "attr_A": "situacaoespacial",
+      "attr_B": "SITUACAOES",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": null
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Adjacentes"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Superpostos"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "setor",
+      "attr_B": "SETOR",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Energético"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Econômico"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Abastecimento de água"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Saneamento básico"
+        }
+      ]
+    },
+    {
+      "attr_A": "mattransp",
+      "attr_B": "MATTRANSP",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Água"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Óleo"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Petróleo"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Nafta"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Gás"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Grãos"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Minério"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Efluentes"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Esgoto"
+        },
+        {
+          "valor_A": 29,
+          "valor_B": "Gasolina"
+        },
+        {
+          "valor_A": 30,
+          "valor_B": "Álcool"
+        },
+        {
+          "valor_A": 31,
+          "valor_B": "Querosene"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipodelimfis",
+      "attr_B": "TIPODELIMF",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Cerca"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Muro"
+        }
+      ]
+    },
+    {
+      "attr_A": "tiposinal",
+      "attr_B": "TIPOSINAL",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Bóia luminosa"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Bóia cega"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Bóia de amarração"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Farol ou farolete"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Barca farol"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Sinalização de margem"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipolimareaesp",
+      "attr_B": "TIPOLIMARE",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Terra pública"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Terra indígena"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Quilombo"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Assentamento rural"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Amazônia legal"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Faixa de fronteira"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Polígono das secas"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Área de preservação permanente"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Reserva legal"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Mosaico"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Distrito florestal"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Corredor ecológico"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Floresta pública"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Sítios RAMSAR"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Sítios do patrimônio"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "Reserva da biosfera"
+        },
+        {
+          "valor_A": 17,
+          "valor_B": "Reserva florestal"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "Reserva ecológica"
+        },
+        {
+          "valor_A": 19,
+          "valor_B": "Estação biológica"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "Horto florestal"
+        },
+        {
+          "valor_A": 21,
+          "valor_B": "Estrada parque"
+        },
+        {
+          "valor_A": 22,
+          "valor_B": "Floresta de rendimento sustentável"
+        },
+        {
+          "valor_A": 23,
+          "valor_B": "Floresta Extrativista"
+        },
+        {
+          "valor_A": 24,
+          "valor_B": "Área de proteção ambiental - APA"
+        },
+        {
+          "valor_A": 25,
+          "valor_B": "Área de Relevante Interesse Ecológico - ARIE"
+        },
+        {
+          "valor_A": 26,
+          "valor_B": "Floresta - FLO"
+        },
+        {
+          "valor_A": 27,
+          "valor_B": "Reserva de Desenvolvimento Sustentável - RDS"
+        },
+        {
+          "valor_A": 28,
+          "valor_B": "Reserva Extrativista - RESEX"
+        },
+        {
+          "valor_A": 29,
+          "valor_B": "Reserva de Fauna - REFAU"
+        },
+        {
+          "valor_A": 30,
+          "valor_B": "Reserva Particular do Patrimônio Natural - RPPN"
+        },
+        {
+          "valor_A": 31,
+          "valor_B": "Estação Ecológica - ESEC"
+        },
+        {
+          "valor_A": 32,
+          "valor_B": "Parque - PAR"
+        },
+        {
+          "valor_A": 33,
+          "valor_B": "Monumento Natural - MONA"
+        },
+        {
+          "valor_A": 34,
+          "valor_B": "Reserva Biológica - REBIO"
+        },
+        {
+          "valor_A": 35,
+          "valor_B": "Refúgio de Vida Silvestre - RVS"
+        },
+        {
+          "valor_A": 36,
+          "valor_B": "Area Militar"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipousocaminhoaer",
+      "attr_B": "TIPOUSOCAM",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 21,
+          "valor_B": "Passageiros"
+        },
+        {
+          "valor_A": 22,
+          "valor_B": "Cargas"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipocaminhoaereo",
+      "attr_B": "TIPOCAMINH",
+      "traducao": [
+        {
+          "valor_A": 12,
+          "valor_B": "Teleférico"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "caladomax",
+      "attr_B": "CALADOMAX"
+    },
+    {
+      "attr_A": "eixoprincipal",
+      "attr_B": "EIXOPRINCI",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": 1
+        },
+        {
+          "valor_A": 2,
+          "valor_B": 0
+        }
+      ]
+    },
+    {
+      "attr_A": "navegabilidade",
+      "attr_B": "NAVEGABILI",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Navegável"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não navegável"
+        }
+      ]
+    },
+    {
+      "attr_A": "profundidademedia",
+      "attr_B": "PROFUNDIDA"
+    },
+    {
+      "attr_A": "compartilhado",
+      "attr_B": "COMPARTILH",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": 1
+        },
+        {
+          "valor_A": 2,
+          "valor_B": 0
+        }
+      ]
+    },
+    {
+      "attr_A": "dentrodepoligono",
+      "attr_B": "DENTRODEPO",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": 1
+        },
+        {
+          "valor_A": 2,
+          "valor_B": 0
+        }
+      ]
+    },
+    {
+      "attr_A": "velocidademedcorrente",
+      "attr_B": "VELOCIDADE"
+    },
+    {
+      "attr_A": "larguramedia",
+      "attr_B": "LARGURAMED"
+    },
+    {
+      "attr_A": "tipocapital",
+      "attr_B": "TIPOCAPITA",
+      "traducao": [
+        {
+          "valor_A": 2,
+          "valor_B": "Capital Federal"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Capital Estadual"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoediflazer",
+      "attr_B": "TIPOEDIFLA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Estádio"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Ginásio"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Museu"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Teatro"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Anfiteatro"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Cinema"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Centro cultural"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Plataforma de pesca"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Chaminé"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoptoenergia",
+      "attr_B": "TIPOPTOENE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Estação geradora de energia"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Subestação de transmissão"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Subestação de  distribuição"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Ponto de ramificação"
+        }
+      ]
+    },
+    {
+      "attr_A": "cota",
+      "attr_B": "COTA"
+    },
+    {
+      "attr_A": "cotacomprovada",
+      "attr_B": "COTACOMPRO",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": 1
+        },
+        {
+          "valor_A": 2,
+          "valor_B": 0
+        }
+      ]
+    },
+    {
+      "attr_A": "tipobanco",
+      "attr_B": "TIPOBANCO",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Fluvial"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Marítimo"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Lacustre"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Cordão Arenoso"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoplataforma",
+      "attr_B": "TIPOPLATAF",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Petróleo"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Gás"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoponte",
+      "attr_B": "TIPOPONTE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Móvel"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Pênsil"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Fixa"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoterrexp",
+      "attr_B": "TIPOTERREX",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Pedregoso"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Areia"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "Cascalho"
+        },
+        {
+          "valor_A": 23,
+          "valor_B": "Terra"
+        },
+        {
+          "valor_A": 24,
+          "valor_B": "Saibro"
+        }
+      ]
+    },
+    {
+      "attr_A": "causaexposicao",
+      "attr_B": "CAUSAEXPOS",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Natural"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Artificial"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipodepabast",
+      "attr_B": "TIPODEPABA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Tanque"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Caixa d`água"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Cisterna"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "situacaoagua",
+      "attr_B": "SITUACAOAG",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Tratada"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Não tratada"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoareaumida",
+      "attr_B": "TIPOAREAUM",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Lamacento"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Arenoso"
+        }
+      ]
+    },
+    {
+      "attr_A": "codigootto",
+      "attr_B": "CODIGOOTTO"
+    },
+    {
+      "attr_A": "nivelotto",
+      "attr_B": "NIVELOTTO"
+    },
+    {
+      "attr_A": "namaximooperacional",
+      "attr_B": "NAMAXIMOOP"
+    },
+    {
+      "attr_A": "namaximomaximorum",
+      "attr_B": "NAMAXIMOMA"
+    },
+    {
+      "attr_A": "volumeutil",
+      "attr_B": "VOLUMEUTIL"
+    },
+    {
+      "attr_A": "tipoareausocomun",
+      "attr_B": "TIPOAREAUS",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Quilombo"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Assentamento rural"
+        }
+      ]
+    },
+    {
+      "attr_A": "espessalgas",
+      "attr_B": "ESPESSALGA",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Finas"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Médias"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Grossas"
+        }
+      ]
+    },
+    {
+      "attr_A": "datavisita",
+      "attr_B": "DATAVISITA"
+    },
+    {
+      "attr_A": "situacaomarco",
+      "attr_B": "SITUACAOMA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Bom"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Destruído"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Destruído sem chapa"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Destruído com chapa danificada"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Não encontrado"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Não visitado"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Não construído"
+        }
+      ]
+    },
+    {
+      "attr_A": "rede",
+      "attr_B": "REDE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Estadual"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Municipal"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Nacional"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Privada"
+        }
+      ]
+    },
+    {
+      "attr_A": "referencialgrav",
+      "attr_B": "REFERENCI0",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Potsdam 1930"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "IGSN71"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Absoluto"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Local"
+        },
+        {
+          "valor_A": 97,
+          "valor_B": "Não Aplicável"
+        }
+      ]
+    },
+    {
+      "attr_A": "proximidade",
+      "attr_B": "PROXIMIDAD",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Isolado"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Adjacente"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "Coincidente"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoptorefgeodtopo",
+      "attr_B": "TIPOPTOREF",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Vértice de Triangulação - VT"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Referência de Nível - RN"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Estação Gravimétrica - EG"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Estação de Poligonal - EP"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Ponto Astronômico - PA"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Ponto barométrico - B"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Ponto Trigonométrico - RV"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Ponto de Satélite - SAT"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifport",
+      "attr_B": "TIPOEDIFPO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Administrativa"
+        },
+        {
+          "valor_A": 26,
+          "valor_B": "Terminal de passageiros"
+        },
+        {
+          "valor_A": 27,
+          "valor_B": "Terminal de cargas"
+        },
+        {
+          "valor_A": 32,
+          "valor_B": "Armazém"
+        },
+        {
+          "valor_A": 33,
+          "valor_B": "Estaleiro"
+        },
+        {
+          "valor_A": 34,
+          "valor_B": "Dique de estaleiro"
+        },
+        {
+          "valor_A": 35,
+          "valor_B": "Rampa"
+        },
+        {
+          "valor_A": 36,
+          "valor_B": "Carreira"
+        },
+        {
+          "valor_A": 37,
+          "valor_B": "Terminal privativo"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoelemnat",
+      "attr_B": "TIPOELEMNA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Serra"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Morro"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Montanha"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Chapada"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Maciço"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Planalto"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Planície"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Escarpa"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Península"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Ponta"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Cabo"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Praia"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Falésia"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Talude"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "capaccarga",
+      "attr_B": "CAPACCARGA"
+    },
+    {
+      "attr_A": "codtrechorodov",
+      "attr_B": "CODTRECHOR"
+    },
+    {
+      "attr_A": "tipolimoper",
+      "attr_B": "TIPOLIMOPE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Setor censitário"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Linha de base normal"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Linha de base reta"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Costa visível da carta(interpretada)"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Linha preamar média - 1831"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Linha média de enchente-ORD"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoquebramolhe",
+      "attr_B": "TIPOQUEBRA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Quebramar"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Molhe"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoaglomrurisol",
+      "attr_B": "TIPOAGLOMR",
+      "traducao": [
+        {
+          "valor_A": 5,
+          "valor_B": "Aglomerado Rural Isolado - Povoado"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Aglomerado Rural Isolado - Núcleo"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Outros Aglomerados Rurais Isolados"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipocombustivel",
+      "attr_B": "TIPOCOMBUS",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Nuclear"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Diesel"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Gás"
+        },
+        {
+          "valor_A": 33,
+          "valor_B": "Carvão"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipomaqtermica",
+      "attr_B": "TIPOMAQTER",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Turbina à gás (TBGS)"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Turbina à vapor (TBVP)"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Ciclo combinado (CLCB)"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Motor de Combustão Interna (NCIA)"
+        }
+      ]
+    },
+    {
+      "attr_A": "geracao",
+      "attr_B": "GERACAO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Eletricidade - GER 0"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "CoGeração"
+        }
+      ]
+    },
+    {
+      "attr_A": "combrenovavel",
+      "attr_B": "COMBRENOVA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": null
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "alturaestimada",
+      "attr_B": "ALTURAESTI"
+    },
+    {
+      "attr_A": "arranjofases",
+      "attr_B": "ARRANJOFAS"
+    },
+    {
+      "attr_A": "tipotorre",
+      "attr_B": "TIPOTORRE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Autoportante"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Estaiada"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipolimmassa",
+      "attr_B": "TIPOLIMMAS",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Costa visível da carta"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Margem de massa d`água"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Margem esquerda de trechos de massa d`água"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Margem direita de trechos de massa d`água"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Limite interno entre massas e/ou trechos"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Limite com elemento artificial"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Limite interno com foz marítima"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipolimpol",
+      "attr_B": "TIPOLIMPOL",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Internacional"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Estadual"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Municipal"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipolimintramun",
+      "attr_B": "TIPOLIMINT",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Distrital"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Sub-distrital"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Perímetro urbano legal"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Região administrativa"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Bairro"
+        }
+      ]
+    },
+    {
+      "attr_A": "materialpredominante",
+      "attr_B": "MATERIALPR",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Rocha"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Areia"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Areia Fina"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Lama"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Argila"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "Lodo"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "Cascalho"
+        },
+        {
+          "valor_A": 19,
+          "valor_B": "Seixo"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "Coral"
+        },
+        {
+          "valor_A": 21,
+          "valor_B": "Concha"
+        },
+        {
+          "valor_A": 22,
+          "valor_B": "Ervas Marinhas"
+        },
+        {
+          "valor_A": 24,
+          "valor_B": "Saibro"
+        },
+        {
+          "valor_A": 50,
+          "valor_B": "Pedra"
+        },
+        {
+          "valor_A": 97,
+          "valor_B": "Não Aplicável"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifmil",
+      "attr_B": "TIPOEDIFMI",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Aquartelamento"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Campo de instrução"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Campo de tiro"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Base aérea"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "Distrito naval"
+        },
+        {
+          "valor_A": 17,
+          "valor_B": "Hotel de trânsito"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "Delegacia serviço militar"
+        },
+        {
+          "valor_A": 19,
+          "valor_B": "Posto"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "nascente",
+      "attr_B": "NASCENTE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifenergia",
+      "attr_B": "TIPOEDIFEN",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Administração"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Oficinas"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Segurança"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Depósito"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Chaminé"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "trafego",
+      "attr_B": "TRAFEGO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Permanente"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Periódico"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoestgerad",
+      "attr_B": "TIPOESTGER",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Eólica"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Solar"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Maré-motriz"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "canteirodivisorio",
+      "attr_B": "CANTEIRODI",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": 1
+        },
+        {
+          "valor_A": 2,
+          "valor_B": 0
+        }
+      ]
+    },
+    {
+      "attr_A": "tipotunel",
+      "attr_B": "TIPOTUNEL",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Túnel"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Passagem subterrânea sob via"
+        }
+      ]
+    },
+    {
+      "attr_A": "especiepredominante",
+      "attr_B": "ESPECIEPRE",
+      "traducao": [
+        {
+          "valor_A": 10,
+          "valor_B": "Cipó"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Bambu"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Sororoca"
+        },
+        {
+          "valor_A": 17,
+          "valor_B": "Palmeira"
+        },
+        {
+          "valor_A": 27,
+          "valor_B": "Araucária"
+        },
+        {
+          "valor_A": 41,
+          "valor_B": "Babaçu"
+        },
+        {
+          "valor_A": 96,
+          "valor_B": "Não identificado"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        }
+      ]
+    },
+    {
+      "attr_A": "caracteristicafloresta",
+      "attr_B": "CARACTERIS",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Floresta"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Mata"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Bosque"
+        }
+      ]
+    },
+    {
+      "attr_A": "pesosuportmaximo",
+      "attr_B": "PESOSUPORT"
+    },
+    {
+      "attr_A": "emduto",
+      "attr_B": "EMDUTO",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": 1
+        },
+        {
+          "valor_A": 2,
+          "valor_B": 0
+        }
+      ]
+    },
+    {
+      "attr_A": "tensaoeletrica",
+      "attr_B": "TENSAOELET"
+    },
+    {
+      "attr_A": "especie",
+      "attr_B": "ESPECIE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Transmissão"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Distribuição"
+        }
+      ]
+    },
+    {
+      "attr_A": "numcircuitos",
+      "attr_B": "NUMCIRCUIT"
+    },
+    {
+      "attr_A": "tipodepsaneam",
+      "attr_B": "TIPODEPSAN",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Tanque"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Depósito de lixo"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Aterro sanitário"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Aterro controlado"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "construcao",
+      "attr_B": "CONSTRUCAO",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Fechada"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Aberta"
+        },
+        {
+          "valor_A": 97,
+          "valor_B": "Não aplicável"
+        }
+      ]
+    },
+    {
+      "attr_A": "residuo",
+      "attr_B": "RESIDUO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Líquido"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Sólido"
+        }
+      ]
+    },
+    {
+      "attr_A": "tiporesiduo",
+      "attr_B": "TIPORESIDU",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Esgoto"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Lixo domiciliar e comercial"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Lixo tóxico"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Lixo séptico"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Chorume"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "Vinhoto"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipousoedif",
+      "attr_B": "TIPOUSOEDI",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Próprio nacional"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Uso especial da União"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifcivil",
+      "attr_B": "TIPOEDIFCI",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Policial"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Prisional"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Cartorial"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Gestão"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Eleitoral"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Produção e/ou pesquisa"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Seguridade Social"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Câmara Municipal"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Assembléia Legislativa"
+        },
+        {
+          "valor_A": 22,
+          "valor_B": "Prefeitura"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifaero",
+      "attr_B": "TIPOEDIFAE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Administrativa"
+        },
+        {
+          "valor_A": 26,
+          "valor_B": "Terminal de passageiros"
+        },
+        {
+          "valor_A": 27,
+          "valor_B": "Terminal de cargas"
+        },
+        {
+          "valor_A": 28,
+          "valor_B": "Torre de controle"
+        },
+        {
+          "valor_A": 29,
+          "valor_B": "Hangar"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipobrejopantano",
+      "attr_B": "TIPOBREJOP",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Brejo"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Pântano"
+        }
+      ]
+    },
+    {
+      "attr_A": "nometi",
+      "attr_B": "NOMETI"
+    },
+    {
+      "attr_A": "situacaojuridica",
+      "attr_B": "SITUACAOJU",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": null
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Delimitada"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Declarada"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Homologada ou demarcada"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Regularizada"
+        }
+      ]
+    },
+    {
+      "attr_A": "grupoetnico",
+      "attr_B": "GRUPOETNIC"
+    },
+    {
+      "attr_A": "perimetrooficial",
+      "attr_B": "PERIMETROO"
+    },
+    {
+      "attr_A": "datasituacaojuridica",
+      "attr_B": "DATASITUAC"
+    },
+    {
+      "attr_A": "nrlinhas",
+      "attr_B": "NRLINHAS",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Simples"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Dupla"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Múltipla"
+        }
+      ]
+    },
+    {
+      "attr_A": "eletrificada",
+      "attr_B": "ELETRIFICA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "emarruamento",
+      "attr_B": "EMARRUAMEN",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "bitola",
+      "attr_B": "BITOLA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Métrica"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Internacional"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Larga"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Mista Métrica Internacional"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Mista Métrica Larga"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Mista Internacional Larga"
+        }
+      ]
+    },
+    {
+      "attr_A": "posicaorelativa",
+      "attr_B": "POSICAOREL",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Superfície"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Elevado"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Emerso"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Submerso"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Subterrâneo"
+        }
+      ]
+    },
+    {
+      "attr_A": "jurisdicao",
+      "attr_B": "JURISDICAO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Federal"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Estadual"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Municipal"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Particular"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Propriedade particular"
+        }
+      ]
+    },
+    {
+      "attr_A": "concessionaria",
+      "attr_B": "CONCESSION"
+    },
+    {
+      "attr_A": "codtrechoferrov",
+      "attr_B": "CODTRECHOF"
+    },
+    {
+      "attr_A": "isolada",
+      "attr_B": "ISOLADA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "coletiva",
+      "attr_B": "COLETIVA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "nivelatencao",
+      "attr_B": "NIVELATENC",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": null
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Primário"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Secundário"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Terciário"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoclassecnae",
+      "attr_B": "TIPOCLASSE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "40.11-8 - Produção de Energia Elétrica"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "40.12-6 - Transmissão de Energia Elétrica"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "40.14-2 - Distribuição de Energia Elétrica"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "41.00-9 - Captação Tratamento e Distribuição de Água"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "64.20-3 - Telecomunicações"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "75.11-6 - Administração Pública em Geral"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "75.12-4 - Regulação das Atividades Sociais e Culturais"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "75.13-2 - Regulação das Atividades Econômicas"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "75.14-0 - Atividades de Apoio à Administração Pública"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "75.21-3 - Relações Exteriores"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "75.22-1 - Defesa"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "75.23-0 - Justiça"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "75.24-8 - Segurança e Ordem Pública"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "75.25-6 - Defesa Civil"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "75.30-2 - Seguridade Social"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "80.13-6 - Educação Infantil - Creche"
+        },
+        {
+          "valor_A": 17,
+          "valor_B": "80.14-4 - Educação Infantil - Pré-Escola"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "80.15-2 - Ensino Fundamental"
+        },
+        {
+          "valor_A": 19,
+          "valor_B": "80.20-9 - Ensino Médio"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "80.31-4 - Educação Superior - Graduação"
+        },
+        {
+          "valor_A": 21,
+          "valor_B": "80.32-2 - Educação Superior - Graduação e Pós-Graduação"
+        },
+        {
+          "valor_A": 22,
+          "valor_B": "80.33-0 - Educação Superior - Pós-Graduação e Extensão"
+        },
+        {
+          "valor_A": 23,
+          "valor_B": "80.96-9 - Educação Profissional de Nível Técnico"
+        },
+        {
+          "valor_A": 24,
+          "valor_B": "80.97-7 - Educação Profissional de Nível Tecnológico"
+        },
+        {
+          "valor_A": 25,
+          "valor_B": "80.99-3 - Outras Atividades de Ensino"
+        },
+        {
+          "valor_A": 26,
+          "valor_B": "85.11-1 Atendimento Hospitalar (Hospital)"
+        },
+        {
+          "valor_A": 27,
+          "valor_B": "85.12-0 Atendimento a Urgência e Emergências (Pronto Socorro)"
+        },
+        {
+          "valor_A": 28,
+          "valor_B": "85.13-8 Atenção Ambulatorial (Posto e Centro de Saúde)"
+        },
+        {
+          "valor_A": 29,
+          "valor_B": "85.14-6 Serviços de Complementação Diagnóstica ou Terapêutica"
+        },
+        {
+          "valor_A": 30,
+          "valor_B": "85.16-2 Outras Atividades Relacionadas com a Atenção à Saúde (Instituto de Pesquisa)"
+        },
+        {
+          "valor_A": 31,
+          "valor_B": "85.20-0 Serviços Veterinários"
+        },
+        {
+          "valor_A": 32,
+          "valor_B": "85.31-6 - Serviços Sociais com alojamento"
+        },
+        {
+          "valor_A": 33,
+          "valor_B": "85.32-4 - Serviços Sociais sem alojamento"
+        },
+        {
+          "valor_A": 34,
+          "valor_B": "90.00-0 - Limpeza Urbana e Esgoto e Atividades Relacionadas"
+        },
+        {
+          "valor_A": 35,
+          "valor_B": "91.91-0 - Atividades de Organizações Religiosas"
+        },
+        {
+          "valor_A": 97,
+          "valor_B": "Não Aplicável"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "desnivel",
+      "attr_B": "DESNIVEL"
+    },
+    {
+      "attr_A": "calado",
+      "attr_B": "CALADO"
+    },
+    {
+      "attr_A": "tipoassociado",
+      "attr_B": "TIPOASSOCI",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Cidade"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Vila"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifabast",
+      "attr_B": "TIPOEDIFAB",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Captação"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Tratamento"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Recalque"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "descricao",
+      "attr_B": "DESCRICAO"
+    },
+    {
+      "attr_A": "tipoatracad",
+      "attr_B": "TIPOATRACA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 38,
+          "valor_B": "Cais"
+        },
+        {
+          "valor_A": 39,
+          "valor_B": "Cais flutuante"
+        },
+        {
+          "valor_A": 40,
+          "valor_B": "Trapiche"
+        },
+        {
+          "valor_A": 41,
+          "valor_B": "Molhe de atracação"
+        },
+        {
+          "valor_A": 42,
+          "valor_B": "Pier"
+        },
+        {
+          "valor_A": 43,
+          "valor_B": "Dolfim"
+        },
+        {
+          "valor_A": 44,
+          "valor_B": "Desembarcadouro"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipolocalcrit",
+      "attr_B": "TIPOLOCALC",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Subestação de válvulas e/ou bombas"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Risco geotécnico"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Interferência com localidades"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Interferência com hidrografia"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Interferência com áreas especiais"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Interferência com vias"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Outras interferências"
+        }
+      ]
+    },
+    {
+      "attr_A": "ovgd",
+      "attr_B": "OVGD",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifturist",
+      "attr_B": "TIPOEDIFTU",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Cruzeiro"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Estátua"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Mirante"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Monumento"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Panteão"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipocerr",
+      "attr_B": "TIPOCERR",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Cerrado"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Cerradão"
+        }
+      ]
+    },
+    {
+      "attr_A": "modalidade",
+      "attr_B": "MODALIDADE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Radiocomunicação"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Radiodifusão/som e imagem"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Telefonia"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Dados"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Radiodifusão/som"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outras"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoalterantrop",
+      "attr_B": "TIPOALTERA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 24,
+          "valor_B": "Caixa de empréstimo"
+        },
+        {
+          "valor_A": 25,
+          "valor_B": "Área aterrada"
+        },
+        {
+          "valor_A": 26,
+          "valor_B": "Corte"
+        },
+        {
+          "valor_A": 27,
+          "valor_B": "Aterro"
+        },
+        {
+          "valor_A": 28,
+          "valor_B": "Resíduo de bota-fora"
+        },
+        {
+          "valor_A": 29,
+          "valor_B": "Resíduo sólido em geral"
+        }
+      ]
+    },
+    {
+      "attr_A": "destinacaofundeadouro",
+      "attr_B": "DESTINACAO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Fundeadouro recomendado sem limite definido"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Fundeadouro com designação alfanumérica"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Áreas de fundeio com limite definido"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Áreas de fundeio proibido"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipofontedagua",
+      "attr_B": "TIPOFONTED",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Poço"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Poço Artesiano"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Olho d`água"
+        }
+      ]
+    },
+    {
+      "attr_A": "qualidagua",
+      "attr_B": "QUALIDAGUA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Potável"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não potável"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Mineral"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Salobra"
+        }
+      ]
+    },
+    {
+      "attr_A": "denominacaoassociada",
+      "attr_B": "DENOMINACA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": null
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Cristã"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Israelita"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Muçulmana"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outras"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipocemiterio",
+      "attr_B": "TIPOCEMITE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Crematório"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Parque"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Vertical"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Comum"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Túmulo Isolado"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoentroncamento",
+      "attr_B": "TIPOENTRON",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Cruzamento rodoviário"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Círculo rodoviário"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Trevo rodoviário"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Rótula"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Entroncamento ferroviário"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "chamine",
+      "attr_B": "CHAMINE",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": 1
+        },
+        {
+          "valor_A": 2,
+          "valor_B": 0
+        }
+      ]
+    },
+    {
+      "attr_A": "tipounidusosust",
+      "attr_B": "TIPOUNIDUS",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Área de Proteção Ambiental - APA"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Área de Relevante Interesse Ecológico - ARIE"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Floresta - FLO"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Reserva de Desenvolvimento Sustentável - RDS"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Reserva Extrativista - RESEX"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Reserva de Fauna - REFAU"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Reserva Particular do Patrimônio Natural - RPPN"
+        }
+      ]
+    },
+    {
+      "attr_A": "geocodigo",
+      "attr_B": "GEOCODIGO"
+    },
+    {
+      "attr_A": "anodereferencia",
+      "attr_B": "ANODEREFER"
+    },
+    {
+      "attr_A": "tipomassadagua",
+      "attr_B": "TIPOMASSAD",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Oceano"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Baía"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Enseada"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Meandro Abandonado"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Lago"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Lagoa"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Represa/Açude"
+        }
+      ]
+    },
+    {
+      "attr_A": "destinadoa",
+      "attr_B": "DESTINADOA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Madeira"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "Açaí"
+        },
+        {
+          "valor_A": 34,
+          "valor_B": "Turfa"
+        },
+        {
+          "valor_A": 35,
+          "valor_B": "Látex"
+        },
+        {
+          "valor_A": 36,
+          "valor_B": "Castanha"
+        },
+        {
+          "valor_A": 37,
+          "valor_B": "Carnaúba"
+        },
+        {
+          "valor_A": 38,
+          "valor_B": "Coco"
+        },
+        {
+          "valor_A": 39,
+          "valor_B": "Jaborandi"
+        },
+        {
+          "valor_A": 40,
+          "valor_B": "Palmito"
+        },
+        {
+          "valor_A": 41,
+          "valor_B": "Babaçu"
+        },
+        {
+          "valor_A": 43,
+          "valor_B": "Pecuária"
+        },
+        {
+          "valor_A": 44,
+          "valor_B": "Pesca"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "salinidade",
+      "attr_B": "SALINIDADE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Doce"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Salgada"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifcomercserv",
+      "attr_B": "TIPOEDIFCO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Centro comercial"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Mercado"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Centro de convenções"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Feira"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Hotel/motel/pousada"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Restaurante"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "caladomaxseca",
+      "attr_B": "CALADOMAXS"
+    },
+    {
+      "attr_A": "periodicidadeinunda",
+      "attr_B": "PERIODICID"
+    },
+    {
+      "attr_A": "regime",
+      "attr_B": "REGIME",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Permanente"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Permanente com grande variação"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Temporário"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Temporário com leito permanente"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Seco"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Sazonal"
+        }
+      ]
+    },
+    {
+      "attr_A": "extensaotrecho",
+      "attr_B": "EXTENSAOTR"
+    },
+    {
+      "attr_A": "atolegal",
+      "attr_B": "ATOLEGAL"
+    },
+    {
+      "attr_A": "tipounidprotinteg",
+      "attr_B": "TIPOUNIDPR",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Estação Ecológica - ESEC"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Parque - PAR"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Monumento batural - MONA"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Reserva Biológica - REBIO"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Refúgio de Vida Silvestre - RVS"
+        }
+      ]
+    },
+    {
+      "attr_A": "potenciaoutorgada",
+      "attr_B": "POTENCIAOU"
+    },
+    {
+      "attr_A": "destenergelet",
+      "attr_B": "DESTENERGE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Auto-Produção de Energia (APE)"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Auto-Produção com Comercialização de Excedente (APE-COM)"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Comercialização de Energia (COM)"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Produção Independente de Energia (PIE)"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Serviço Público (SP)"
+        }
+      ]
+    },
+    {
+      "attr_A": "codigoestacao",
+      "attr_B": "CODIGOESTA"
+    },
+    {
+      "attr_A": "codigohidreletrica",
+      "attr_B": "CODIGOHIDR"
+    },
+    {
+      "attr_A": "potenciafiscalizada",
+      "attr_B": "POTENCIAFI"
+    },
+    {
+      "attr_A": "tipoexposicao",
+      "attr_B": "TIPOEXPOSI",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Fechado"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Coberto"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Céu aberto"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoconteudo",
+      "attr_B": "TIPOCONTEU",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Insumo"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Produto"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Resíduo"
+        }
+      ]
+    },
+    {
+      "attr_A": "unidadevolume",
+      "attr_B": "UNIDADEVOL",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Litro"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Metro cúbico"
+        }
+      ]
+    },
+    {
+      "attr_A": "valorvolume",
+      "attr_B": "VALORVOLUM"
+    },
+    {
+      "attr_A": "tipodepgeral",
+      "attr_B": "TIPODEPGER",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Galpão"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Silo"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Composteira"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Depósito frigorífico"
+        },
+        {
+          "valor_A": 32,
+          "valor_B": "Armazém"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifagropec",
+      "attr_B": "TIPOEDIFAG",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Sede operacional de fazenda"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Aviário"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Apiário"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Viveiro de plantas"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "Viveiro para aquicultura"
+        },
+        {
+          "valor_A": 17,
+          "valor_B": "Pocilga"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "Curral"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tratamento",
+      "attr_B": "TRATAMENTO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        },
+        {
+          "valor_A": 97,
+          "valor_B": "Não aplicável"
+        }
+      ]
+    },
+    {
+      "attr_A": "modaluso",
+      "attr_B": "MODALUSO",
+      "traducao": [
+        {
+          "valor_A": 4,
+          "valor_B": "Rodoviário"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Ferroviário"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Metroviário"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Dutos"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Rodoferroviário"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Aeroportuário"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Portuário"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        }
+      ]
+    },
+    {
+      "attr_A": "nrpistas",
+      "attr_B": "NRPISTAS"
+    },
+    {
+      "attr_A": "posicaopista",
+      "attr_B": "POSICAOPIS",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Adjacentes"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Superpostas"
+        },
+        {
+          "valor_A": 97,
+          "valor_B": "Não Aplicável"
+        }
+      ]
+    },
+    {
+      "attr_A": "nrfaixas",
+      "attr_B": "NRFAIXAS"
+    },
+    {
+      "attr_A": "vaolivrehoriz",
+      "attr_B": "VAOLIVREHO"
+    },
+    {
+      "attr_A": "gabhorizsup",
+      "attr_B": "GABHORIZSU"
+    },
+    {
+      "attr_A": "gabvertsup",
+      "attr_B": "GABVERTSUP"
+    },
+    {
+      "attr_A": "tipopassagviad",
+      "attr_B": "TIPOPASSAG",
+      "traducao": [
+        {
+          "valor_A": 5,
+          "valor_B": "Passagem elevada"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Viaduto"
+        }
+      ]
+    },
+    {
+      "attr_A": "vaovertical",
+      "attr_B": "VAOVERTICA"
+    },
+    {
+      "attr_A": "cargasuportmaxima",
+      "attr_B": "CARGASUPOR"
+    },
+    {
+      "attr_A": "alturalamina",
+      "attr_B": "ALTURALAMI"
+    },
+    {
+      "attr_A": "tipocampo",
+      "attr_B": "TIPOCAMPO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sujo"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Limpo"
+        }
+      ]
+    },
+    {
+      "attr_A": "ocorrenciaem",
+      "attr_B": "OCORRENCIA",
+      "traducao": [
+        {
+          "valor_A": 5,
+          "valor_B": "Brejo ou Pântano"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Caatinga"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Estepe"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Pastagem"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Cerrado ou cerradão"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Macega ou chavascal"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Floresta"
+        },
+        {
+          "valor_A": 19,
+          "valor_B": "Campinarana"
+        },
+        {
+          "valor_A": 96,
+          "valor_B": "Não Identificado"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoptocontrole",
+      "attr_B": "TIPOPTOCON",
+      "traducao": [
+        {
+          "valor_A": 9,
+          "valor_B": "Ponto de Controle"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Ponto Perspectivo"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Ponto Fotogramétrico"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "materializado",
+      "attr_B": "MATERIALIZ",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "codponto",
+      "attr_B": "CODPONTO"
+    },
+    {
+      "attr_A": "obs",
+      "attr_B": "OBS"
+    },
+    {
+      "attr_A": "codprojeto",
+      "attr_B": "CODPROJETO"
+    },
+    {
+      "attr_A": "tiporef",
+      "attr_B": "TIPOREF",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Altimétrico"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Planimétrico"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Planialtimétrico"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Gravimétrico"
+        }
+      ]
+    },
+    {
+      "attr_A": "altura",
+      "attr_B": "ALTURA"
+    },
+    {
+      "attr_A": "tipoqueda",
+      "attr_B": "TIPOQUEDA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Cachoeira"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Salto"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Catarata"
+        }
+      ]
+    },
+    {
+      "attr_A": "usoprincipal",
+      "attr_B": "USOPRINCIP",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Irrigação"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Abastecimento"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Energia"
+        },
+        {
+          "valor_A": 97,
+          "valor_B": "Não aplicável"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "situamare",
+      "attr_B": "SITUAMARE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": null
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Cobre e descobre"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Sempre fora d´água"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Sempre submerso"
+        }
+      ]
+    },
+    {
+      "attr_A": "situacaocosta",
+      "attr_B": "SITUACAOCO",
+      "traducao": [
+        {
+          "valor_A": 10,
+          "valor_B": "Contíguo"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Afastado"
+        }
+      ]
+    },
+    {
+      "attr_A": "tiporecife",
+      "attr_B": "TIPORECIFE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Arenito"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Rochoso"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "Coral"
+        }
+      ]
+    },
+    {
+      "attr_A": "classificacao",
+      "attr_B": "CLASSIFICA"
+    },
+    {
+      "attr_A": "tipoptoestmed",
+      "attr_B": "TIPOPTOEST",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Estação Climatológica Principal - CP"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Estação Climatológica Auxiliar - CA"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Estação Agroclimatológica - AC"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Estação Pluviométrica - PL"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Estação Eólica - EO"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Estação Evaporimétrica - EV"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Estação Solarimétrica - SL"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Estação de Radar Meteorológico - RD"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Estação de Radiossonda - RS"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Estação Fluviométrica - FL"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Estação Maregráfica - MA"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Estação de Marés Terrestres - Crosta"
+        }
+      ]
+    },
+    {
+      "attr_A": "orgaoenteresp",
+      "attr_B": "ORGAOENTER"
+    },
+    {
+      "attr_A": "codestacao",
+      "attr_B": "CODESTACAO"
+    },
+    {
+      "attr_A": "tipomacchav",
+      "attr_B": "TIPOMACCHA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Macega"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Chavascal"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipocampoquadra",
+      "attr_B": "TIPOCAMPOQ",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Futebol"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Basquete"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Vôlei"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Pólo"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Hipismo"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Poliesportiva"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Tênis"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "codiso3166",
+      "attr_B": "CODISO3166"
+    },
+    {
+      "attr_A": "cultivopredominante",
+      "attr_B": "CULTIVOPRE",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Milho"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Banana"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Laranja"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Trigo"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Algodão herbáceo"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Cana-de-Açúcar"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Fumo"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Soja"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Batata inglesa"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Mandioca"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Feijão"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Arroz"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Café"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Cacau"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "Erva-mate"
+        },
+        {
+          "valor_A": 17,
+          "valor_B": "Palmeira"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "Açaí"
+        },
+        {
+          "valor_A": 19,
+          "valor_B": "Seringueira"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "Eucalipto"
+        },
+        {
+          "valor_A": 21,
+          "valor_B": "Acácia"
+        },
+        {
+          "valor_A": 22,
+          "valor_B": "Algaroba"
+        },
+        {
+          "valor_A": 23,
+          "valor_B": "Pinus"
+        },
+        {
+          "valor_A": 24,
+          "valor_B": "Pastagem cultivada"
+        },
+        {
+          "valor_A": 25,
+          "valor_B": "Hortaliças"
+        },
+        {
+          "valor_A": 26,
+          "valor_B": "Bracatinga"
+        },
+        {
+          "valor_A": 27,
+          "valor_B": "Araucária"
+        },
+        {
+          "valor_A": 28,
+          "valor_B": "Carnauba"
+        },
+        {
+          "valor_A": 29,
+          "valor_B": "Pera"
+        },
+        {
+          "valor_A": 30,
+          "valor_B": "Maçã"
+        },
+        {
+          "valor_A": 31,
+          "valor_B": "Pêssego"
+        },
+        {
+          "valor_A": 32,
+          "valor_B": "Juta"
+        },
+        {
+          "valor_A": 33,
+          "valor_B": "Cebola"
+        },
+        {
+          "valor_A": 42,
+          "valor_B": "Videira"
+        },
+        {
+          "valor_A": 96,
+          "valor_B": "Não identificado"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "espessuradap",
+      "attr_B": "ESPESSURAD"
+    },
+    {
+      "attr_A": "terreno",
+      "attr_B": "TERRENO",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Seco"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Irrigado"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Inundado"
+        }
+      ]
+    },
+    {
+      "attr_A": "espacamentoindividuos",
+      "attr_B": "ESPACAMENT"
+    },
+    {
+      "attr_A": "tipolavoura",
+      "attr_B": "TIPOLAVOUR",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Perene"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Semi-perene"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Anual"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoequipagropec",
+      "attr_B": "TIPOEQUIPA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Pivô central"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipopostofisc",
+      "attr_B": "TIPOPOSTOF",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Tributação"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Fiscalização"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Mista"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "sistemageodesico",
+      "attr_B": "SISTEMAGEO",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "SAD-69"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "SIRGAS"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "WGS-84"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Córrego Alegre"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Astro Chuá"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Outra referência"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipomarcolim",
+      "attr_B": "TIPOMARCOL",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Internacional"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Estadual"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Municipal"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "outrarefplan",
+      "attr_B": "OUTRAREFPL"
+    },
+    {
+      "attr_A": "longitude",
+      "attr_B": "LONGITUDE"
+    },
+    {
+      "attr_A": "altitudeortometrica",
+      "attr_B": "ALTITUDEOR"
+    },
+    {
+      "attr_A": "referencialaltim",
+      "attr_B": "REFERENCIA",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Torres"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Imbituba"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Santana"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Local"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Outra referência"
+        }
+      ]
+    },
+    {
+      "attr_A": "latitude",
+      "attr_B": "LATITUDE"
+    },
+    {
+      "attr_A": "orgresp",
+      "attr_B": "ORGRESP"
+    },
+    {
+      "attr_A": "outrarefalt",
+      "attr_B": "OUTRAREFAL"
+    },
+    {
+      "attr_A": "usopista",
+      "attr_B": "USOPISTA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Particular"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Público"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Militar"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Público/Militar"
+        }
+      ]
+    },
+    {
+      "attr_A": "homologacao",
+      "attr_B": "HOMOLOGACA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipopista",
+      "attr_B": "TIPOPISTA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Atletismo"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Ciclismo"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Motociclismo"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Automobilismo"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Corrida de cavalos"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Pista de pouso"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Pista de táxi"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Heliporto"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "revestimento",
+      "attr_B": "REVESTIMEN",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Leito natural"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Revestimento primário"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Pavimentado"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Calçado"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipodivisaocnae",
+      "attr_B": "TIPODIVISA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Agricultura Pecuária e Serviços Relacionados"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Silvicultura Exploração Florestal e Serviços Relacionados"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Pesca Aquicultura e Serviços Relacionados"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Extração de Carvão Mineral"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "Extração de Petróleo e Serviços Relacionados"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Extração de Minerais Metálicos"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Extração de Minerais Não-Metálicos"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Fabricação Alimentícia e Bebidas"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "Fabricação de Produtos do Fumo"
+        },
+        {
+          "valor_A": 17,
+          "valor_B": "Fabricação de Produtos Têxteis"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "Confecção de Artigos do Vestuário e Acessórios"
+        },
+        {
+          "valor_A": 19,
+          "valor_B": "Preparação de couros e Fabricação de Artefatos de Couro Artigos de Viagem e Calçados"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "Fabricação de produtos de Madeira e Celulose"
+        },
+        {
+          "valor_A": 21,
+          "valor_B": "Fabricação de Celulose Papel e Produtos de Papel"
+        },
+        {
+          "valor_A": 22,
+          "valor_B": "Edição Impressão e Reprodução de Gravações"
+        },
+        {
+          "valor_A": 23,
+          "valor_B": "Fabricação de Coque Refino de Petróleo Elaboração de Combustíveis Nucleares e Produção de Álcool"
+        },
+        {
+          "valor_A": 24,
+          "valor_B": "Fabricação de Produtos Químicos"
+        },
+        {
+          "valor_A": 25,
+          "valor_B": "Fabricação de Artigos de Borracha e Material Plástico"
+        },
+        {
+          "valor_A": 26,
+          "valor_B": "Fabricação de Produtos de Minerais Não-Metálicos"
+        },
+        {
+          "valor_A": 27,
+          "valor_B": "Metalurgia Básica"
+        },
+        {
+          "valor_A": 28,
+          "valor_B": "Fabricação de Produtos de Metal Exclusive Máquinas e Equipamentos"
+        },
+        {
+          "valor_A": 29,
+          "valor_B": "Fabricação de Máquinas e Equipamentos"
+        },
+        {
+          "valor_A": 30,
+          "valor_B": "Fabricação de Máquinas de Escritório e Equipamentos de Informática"
+        },
+        {
+          "valor_A": 31,
+          "valor_B": "Fabricação de Máquinas Aparelhos e Materiais Elétricos"
+        },
+        {
+          "valor_A": 32,
+          "valor_B": "Fabricação de Material Eletrônicode Aparelhos e Equipamentos de Comunicações"
+        },
+        {
+          "valor_A": 33,
+          "valor_B": "Fabricação de Equipamentos de Instrumentação Médico-Hospitalares Instumentos de Precisão e Ópticos Equipamentos para Automação Industrial Cronômetros e Relógios"
+        },
+        {
+          "valor_A": 34,
+          "valor_B": "Fabricação e Montagem de Veículos Automotores Reboques e Carrocerias"
+        },
+        {
+          "valor_A": 35,
+          "valor_B": "Fabricação de Outros Equipamentos de Transporte"
+        },
+        {
+          "valor_A": 36,
+          "valor_B": "Fabricação de Móveis e Industrias Diversas"
+        },
+        {
+          "valor_A": 37,
+          "valor_B": "Reciclagem"
+        },
+        {
+          "valor_A": 45,
+          "valor_B": "Construção"
+        },
+        {
+          "valor_A": 50,
+          "valor_B": "Comércio e Reparação de Veículos Automotores e Motocicletas e Comércio a Varejo de Combustíveis."
+        },
+        {
+          "valor_A": 51,
+          "valor_B": "Comércio por Atacado e Representantes Comerciais. E agentes do comércio"
+        },
+        {
+          "valor_A": 52,
+          "valor_B": "Comércio Varejista e Reparação de Objetos Pessoais e Domésticos."
+        },
+        {
+          "valor_A": 55,
+          "valor_B": "Alojamento e Alimentação"
+        },
+        {
+          "valor_A": 74,
+          "valor_B": "Serviços Prestados Principalmente às Empresas (organizações)."
+        },
+        {
+          "valor_A": 92,
+          "valor_B": "Atividades Recreativas Culturais e Desportivas"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "multimodal",
+      "attr_B": "MULTIMODAL",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "funcaoedifmetroferrov",
+      "attr_B": "FUNCAOEDIF",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Administrativa"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "Estação ferroviária de passageiros"
+        },
+        {
+          "valor_A": 17,
+          "valor_B": "Estação metroviária"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "Terminal ferroviário de cargas"
+        },
+        {
+          "valor_A": 19,
+          "valor_B": "Terminal ferroviário de passageiros e cargas"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "Oficina de manutenção"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoilha",
+      "attr_B": "TIPOILHA",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Fluvial"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Marítima"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Lacustre"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Mista"
+        }
+      ]
+    },
+    {
+      "attr_A": "areaoficial",
+      "attr_B": "AREAOFICIA"
+    },
+    {
+      "attr_A": "tipooutunidprot",
+      "attr_B": "TIPOOUTUNI",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Área de preservação permanente"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Reserva legal"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Mosaico"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Distrito florestal"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Corredor ecológico"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Floresta pública"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Sítios RAMSAR"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Sítios do patrimônio"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Reserva da biosfera"
+        }
+      ]
+    },
+    {
+      "attr_A": "historicomodificacao",
+      "attr_B": "HISTORICOM"
+    },
+    {
+      "attr_A": "sigla",
+      "attr_B": "SIGLA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "AC"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "AL"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "AP"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "AM"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "BA"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "CE"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "DF"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "ES"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "GO"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "MA"
+        },
+        {
+          "valor_A": 11,
+          "valor_B": "MT"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "MS"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "MG"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "PA"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "PB"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "PR"
+        },
+        {
+          "valor_A": 17,
+          "valor_B": "PE"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "PI"
+        },
+        {
+          "valor_A": 19,
+          "valor_B": "RJ"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "RN"
+        },
+        {
+          "valor_A": 21,
+          "valor_B": "RS"
+        },
+        {
+          "valor_A": 22,
+          "valor_B": "RO"
+        },
+        {
+          "valor_A": 23,
+          "valor_B": "RR"
+        },
+        {
+          "valor_A": 24,
+          "valor_B": "SC"
+        },
+        {
+          "valor_A": 25,
+          "valor_B": "SP"
+        },
+        {
+          "valor_A": 26,
+          "valor_B": "SE"
+        },
+        {
+          "valor_A": 27,
+          "valor_B": "TO"
+        }
+      ]
+    },
+    {
+      "attr_A": "anocriacao",
+      "attr_B": "ANOCRIACAO"
+    },
+    {
+      "attr_A": "tipogrutacaverna",
+      "attr_B": "TIPOGRUTAC",
+      "traducao": [
+        {
+          "valor_A": 19,
+          "valor_B": "Gruta"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "Caverna"
+        }
+      ]
+    },
+    {
+      "attr_A": "tiposumvert",
+      "attr_B": "TIPOSUMVER",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Sumidouro"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Vertedouro"
+        }
+      ]
+    },
+    {
+      "attr_A": "causa",
+      "attr_B": "CAUSA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Canalização"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Gruta ou Fenda"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Absorção"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifsaneam",
+      "attr_B": "TIPOEDIFSA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Recalque"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Tratamento de esgoto"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Usina de reciclagem"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Incinerador"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "administracao",
+      "attr_B": "ADMINISTRA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Federal"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Estadual"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Municipal"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Estadual/Municipal"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Distrital"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Particular"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Concessionada"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Privada"
+        },
+        {
+          "valor_A": 97,
+          "valor_B": "Não aplicável"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Mista"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifrod",
+      "attr_B": "TIPOEDIFRO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Terminal interestadual"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Terminal urbano"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Parada interestadual"
+        },
+        {
+          "valor_A": 12,
+          "valor_B": "Posto de pesagem"
+        },
+        {
+          "valor_A": 13,
+          "valor_B": "Posto de pedágio"
+        },
+        {
+          "valor_A": 14,
+          "valor_B": "Posto de fiscalização"
+        },
+        {
+          "valor_A": 15,
+          "valor_B": "Administrativa"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoprodutoresiduo",
+      "attr_B": "TIPOPRODUT",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Petróleo"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Gás"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Grãos"
+        },
+        {
+          "valor_A": 16,
+          "valor_B": "Vinhoto"
+        },
+        {
+          "valor_A": 17,
+          "valor_B": "Estrume"
+        },
+        {
+          "valor_A": 18,
+          "valor_B": "Cascalho"
+        },
+        {
+          "valor_A": 19,
+          "valor_B": "Semente"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "Inseticida"
+        },
+        {
+          "valor_A": 21,
+          "valor_B": "Folhagens"
+        },
+        {
+          "valor_A": 22,
+          "valor_B": "Pedra"
+        },
+        {
+          "valor_A": 23,
+          "valor_B": "Granito"
+        },
+        {
+          "valor_A": 24,
+          "valor_B": "Mármore"
+        },
+        {
+          "valor_A": 25,
+          "valor_B": "Bauxita"
+        },
+        {
+          "valor_A": 26,
+          "valor_B": "Manganês"
+        },
+        {
+          "valor_A": 27,
+          "valor_B": "Talco"
+        },
+        {
+          "valor_A": 28,
+          "valor_B": "Óleo diesel"
+        },
+        {
+          "valor_A": 29,
+          "valor_B": "Gasolina"
+        },
+        {
+          "valor_A": 30,
+          "valor_B": "Álcool"
+        },
+        {
+          "valor_A": 31,
+          "valor_B": "Querosene"
+        },
+        {
+          "valor_A": 32,
+          "valor_B": "Cobre"
+        },
+        {
+          "valor_A": 33,
+          "valor_B": "Carvão"
+        },
+        {
+          "valor_A": 34,
+          "valor_B": "Sal"
+        },
+        {
+          "valor_A": 35,
+          "valor_B": "Ferro"
+        },
+        {
+          "valor_A": 36,
+          "valor_B": "Escória"
+        },
+        {
+          "valor_A": 37,
+          "valor_B": "Ouro"
+        },
+        {
+          "valor_A": 38,
+          "valor_B": "Diamante"
+        },
+        {
+          "valor_A": 39,
+          "valor_B": "Prata"
+        },
+        {
+          "valor_A": 40,
+          "valor_B": "Pedras preciosas"
+        },
+        {
+          "valor_A": 41,
+          "valor_B": "Forragem"
+        },
+        {
+          "valor_A": 42,
+          "valor_B": "Areia"
+        },
+        {
+          "valor_A": 43,
+          "valor_B": "Saibro/Piçarra"
+        },
+        {
+          "valor_A": 98,
+          "valor_B": "Misto"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipopocomina",
+      "attr_B": "TIPOPOCOMI",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Horizontal"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Vertical"
+        },
+        {
+          "valor_A": 97,
+          "valor_B": "Não aplicável"
+        }
+      ]
+    },
+    {
+      "attr_A": "procextracao",
+      "attr_B": "PROCEXTRAC",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Mecanizado"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Manual"
+        }
+      ]
+    },
+    {
+      "attr_A": "atividade",
+      "attr_B": "ATIVIDADE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Prospecção"
+        },
+        {
+          "valor_A": 10,
+          "valor_B": "Produção"
+        }
+      ]
+    },
+    {
+      "attr_A": "tiposecaocnae",
+      "attr_B": "TIPOSECAOC",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "C - Indústrias Extrativas"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "D - Indústrias de Transformação"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "F - Construção"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "formaextracao",
+      "attr_B": "FORMAEXTRA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Céu aberto"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Subterrâneo"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoextmin",
+      "attr_B": "TIPOEXTMIN",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Poço"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Mina"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Garimpo"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Salina"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Pedreira"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Ponto de Prospecção"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "alturamediaindividuos",
+      "attr_B": "ALTURAMEDI"
+    },
+    {
+      "attr_A": "denso",
+      "attr_B": "DENSO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "antropizada",
+      "attr_B": "ANTROPIZAD",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "situacaoemagua",
+      "attr_B": "SITUACAOEM",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Emerso"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Submerso"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Cobre e Descobre"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoobst",
+      "attr_B": "TIPOOBST",
+      "traducao": [
+        {
+          "valor_A": 4,
+          "valor_B": "Natural"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Artificial"
+        }
+      ]
+    },
+    {
+      "attr_A": "depressao",
+      "attr_B": "DEPRESSAO",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": 1
+        },
+        {
+          "valor_A": 2,
+          "valor_B": 0
+        }
+      ]
+    },
+    {
+      "attr_A": "indice",
+      "attr_B": "INDICE",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": "Mestra"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Normal"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Auxiliar"
+        }
+      ]
+    },
+    {
+      "attr_A": "largura",
+      "attr_B": "LARGURA"
+    },
+    {
+      "attr_A": "tipotravessiaped",
+      "attr_B": "TIPOTRAVES",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Passagem subterrânea"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Passarela"
+        },
+        {
+          "valor_A": 9,
+          "valor_B": "Pinguela"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipopostopol",
+      "attr_B": "TIPOPOSTOP",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 20,
+          "valor_B": "Posto PM"
+        },
+        {
+          "valor_A": 21,
+          "valor_B": "Posto PRF"
+        }
+      ]
+    },
+    {
+      "attr_A": "tiporocha",
+      "attr_B": "TIPOROCHA",
+      "traducao": [
+        {
+          "valor_A": 21,
+          "valor_B": "Matacão - pedra"
+        },
+        {
+          "valor_A": 22,
+          "valor_B": "Penedo - isolado"
+        },
+        {
+          "valor_A": 23,
+          "valor_B": "Área Rochosa - lajedo"
+        }
+      ]
+    },
+    {
+      "attr_A": "fixa",
+      "attr_B": "FIXA",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": 1
+        },
+        {
+          "valor_A": 2,
+          "valor_B": 0
+        }
+      ]
+    },
+    {
+      "attr_A": "extensao",
+      "attr_B": "EXTENSAO"
+    },
+    {
+      "attr_A": "obssituacao",
+      "attr_B": "OBSSITUACA"
+    },
+    {
+      "attr_A": "tipooutlimofic",
+      "attr_B": "TIPOOUTLIM",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Mar territorial"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Zona contígua"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Zona econômica exclusiva"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Lateral marítima"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Faixa de fronteira"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Plataforma continental jurídica"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "religiao",
+      "attr_B": "RELIGIAO"
+    },
+    {
+      "attr_A": "operacional",
+      "attr_B": "OPERACIONA",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "situacaofisica",
+      "attr_B": "SITUACAOFI",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecida"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Abandonada"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Destruída"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Em Construção"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Planejada"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Construída"
+        }
+      ]
+    },
+    {
+      "attr_A": "tipoedifrelig",
+      "attr_B": "TIPOEDIFRE",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Igreja"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Templo"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Centro"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Mosteiro"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Convento"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Mesquita"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Sinagoga"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "ensino",
+      "attr_B": "ENSINO",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Sim"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Não"
+        }
+      ]
+    },
+    {
+      "attr_A": "matconstr",
+      "attr_B": "MATCONSTR",
+      "traducao": [
+        {
+          "valor_A": 0,
+          "valor_B": "Desconhecido"
+        },
+        {
+          "valor_A": 1,
+          "valor_B": "Alvenaria"
+        },
+        {
+          "valor_A": 2,
+          "valor_B": "Concreto"
+        },
+        {
+          "valor_A": 3,
+          "valor_B": "Metal"
+        },
+        {
+          "valor_A": 4,
+          "valor_B": "Rocha"
+        },
+        {
+          "valor_A": 5,
+          "valor_B": "Madeira"
+        },
+        {
+          "valor_A": 6,
+          "valor_B": "Arame"
+        },
+        {
+          "valor_A": 7,
+          "valor_B": "Tela ou Alambrado"
+        },
+        {
+          "valor_A": 8,
+          "valor_B": "Cerca viva"
+        },
+        {
+          "valor_A": 23,
+          "valor_B": "Terra"
+        },
+        {
+          "valor_A": 25,
+          "valor_B": "Fibra ótica"
+        },
+        {
+          "valor_A": 26,
+          "valor_B": "Fio Metálico"
+        },
+        {
+          "valor_A": 97,
+          "valor_B": "Não Aplicável"
+        },
+        {
+          "valor_A": 99,
+          "valor_B": "Outros"
+        }
+      ]
+    },
+    {
+      "attr_A": "nomeabrev",
+      "attr_B": "NOMEABREV"
+    },
+    {
+      "attr_A": "geometriaaproximada",
+      "attr_B": "GEOMETRIAA",
+      "traducao": [
+        {
+          "valor_A": 1,
+          "valor_B": 1
+        },
+        {
+          "valor_A": 2,
+          "valor_B": 0
+        }
+      ]
+    },
+    {
+      "attr_A": "nome",
+      "attr_B": "NOME"
+    }
+  ],
+  "atributos_default_B": [],
+  "atributos_default_A": []
+}
